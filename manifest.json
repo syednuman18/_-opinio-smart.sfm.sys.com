@@ -1,0 +1,23 @@
+{
+  "name": "Opinio",
+  "short_name": "Opinio",
+  "description": "opinio-Smart Student Feedback Management System",
+  "start_url": "/_-opinio-smart.sfm.sys.com/index.html",
+  "scope": "/_-opinio-smart.sfm.sys.com/",
+  "display": "standalone",
+  "orientation":"portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#2e8b57",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
